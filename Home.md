@@ -1,0 +1,13 @@
+Welcome to the SOEN-341_Project_Team-A wiki!
+
+This wiki is dedicated to information regarding the project for SOEN 341.
+
+The topic is a website where users can buy/sell items like kijiji. It is still under development and currently uses the following frameworks:
+
+Front end:
+- Bootstrap for html, css, javascript and php.
+
+Back end:
+- MySQL for database management.
+
+The IDE's used by the members working on the project are Sublime for front end web development and MySQL's GUI web page and command line.
