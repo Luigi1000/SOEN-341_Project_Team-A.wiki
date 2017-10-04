@@ -74,3 +74,43 @@ The main consensus was to use php scripts to read/write information from/to the 
 There was discussion of if we should each run our own server and test our work with the content from the repo or if one server should be hosted and it be used as the testing grounds. The one server approach was decided upon and is going to be setup so other members can work on it.
 
 
+## [SOEN 341 – Sprint 2, 4th Meeting] Meeting Minutes
+Location: 400-2 hall building  
+Date: 29/9/17  
+Time: 11:45 AM - 12:10 PM  
+Attendees: All members of group A.
+
+
+Items discussed:
+
+1) Discussion of user stories and feedback from sprit 1.
+Team has decided to discuss that user stories provided as well as ones we decide going forward will better focus tasks and features which should be implemented for the project and will be a bigger part as of sprint 3.
+
+2) Link wiki to issues, include minutes the, review the issues and use github to communicate. Be a bit more descriptive to the reason why an issue was closed.
+Group has agreed to be more descriptive on changes, issues and other communications as to why things were changed, closed, merged or for other major communications which require more than a simple e-mail to explain.
+
+3) Discussion and clarification of the use of issues for enchantments, fixes or if they are required every time a change is made.
+Issues should be when everything is done and the problems are completed and described.
+
+4) The use of travis ci for continuous integration of the project and verification of it.
+The use of this website will be picked up and it will be used starting sprint 3 as it will allow for better continuous integration of the project overall as it came as a recommendation by the T.A.
+
+
+## [SOEN 341 – Sprint 2, 5th Meeting] Meeting Minutes
+Location: 8th floor hall building  
+Date: 3/10/17  
+Time: 1:51 PM - 2:15 PM  
+Attendees: All members of group A.
+
+
+Items discussed:
+
+1) Discussion of progress with user registration and login. Also verification of its functionality.
+User registration and login are completed, require only minor adjustments to ensure security of user passwords as well as to verify that the database connection is working to pass the information correctly during a test of each function.
+
+2) Discussion of progress with item categories and their web implementation.
+Item categories are being further sub divided into 2 groups from their generalized version. Searching listings from the categories and their sub groups has not been implemented yet but will be something to add on to the backlog for sprint 3 possibly.
+
+3) Discussion of possible issues left over and ones to possibly carry over to sprint 3.
+Features to include for sprint 3 would be better enhancing aspects of the listings page, verifying the creation of individual pages for each listing, uploading of images to the server for when a user creates a listing as well as expanding upon the user’s specific account page.
+
