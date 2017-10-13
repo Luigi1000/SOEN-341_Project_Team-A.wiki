@@ -13,7 +13,7 @@ Items discussed:
 Creation and verification of login, register, listings and other misc. supporting web pages left over from sprint 2 such as the about and contact us pages.
 
 2) Discussion of new features from our individual user stories as well as the estimations of duration, priority, and difficulity and people required for each story.   
-Refer to the below e-mail for exact details on the user stories and their division of work.
+Refer to the below e-mail for exact details on the user stories and their division of work. From team leader to other members of group A.
 
 ### User story e-mail
 So for sprint 3 we have the following 4 user stories to do:  
