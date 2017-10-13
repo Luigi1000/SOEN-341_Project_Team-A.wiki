@@ -74,6 +74,8 @@ By developing on a separate branch you can develop aspects in their own branch a
 Allows for the planning and assigning of backlog to future milestones.
 4) Use of travis ci by setup for the .travis.yml file.
 Allows for checking by continuous integration and verification on each pull into the master.
+5) Discussion of assignments from the user stories for other members.
+Neelu on userstory 1; Anita and Sirdath user story 2; Yang, Youngtang and Bochang user story 4, Dania user story 4.
 
 
 ## [SOEN 341 – Sprint 3, 3rd Meeting] Meeting Minutes
@@ -85,12 +87,9 @@ Attendees: All members of group A except Anita.
 
 Items discussed:
 
-1) Discussion of assignments from the user stories for other members.
-Neelu on userstory 1; Anita and Sirdath user story 2; Yang, Youngtang and Bochang user story 4, Dania user story 4.
-
-2) Discussion of sorting listing items in database with 3 categories. 
+1) Discussion of sorting listing items in database with 3 categories. 
 The requirement that items in the database must be able to be sorted based on the clicked category which are cascaded from broad to narrow.
 
-3) Discussion of generation of pages automatically for specific listings and user profiles.
+2) Discussion of generation of pages automatically for specific listings and user profiles.
 The item listings and user profiles should be created automatically for each unique item and user right after they are created and entered into the database.
 
