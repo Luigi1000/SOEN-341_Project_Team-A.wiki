@@ -66,15 +66,15 @@ Attendees: All members of group A.
 
 Items discussed:
 
-1) Use of more labels for distinct features. 
+1) Use of more labels for distinct features.    
 By using more custom labels it gives simple way for others to get an idea of what key items the issue addresses without going into it.   
-2) The use of a branch for the development of a feature.
+2) The use of a branch for the development of a feature.   
 By developing on a separate branch you can develop aspects in their own branch and hopefully reduce the number of conflicts as well as keep it feature specific for pull requests.   
-3) Create extra sprints for the rest of the project.
+3) Create extra sprints for the rest of the project.   
 Allows for the planning and assigning of backlog to future milestones.
-4) Use of travis ci by setup for the .travis.yml file.
+4) Use of travis ci by setup for the .travis.yml file.   
 Allows for checking by continuous integration and verification on each pull into the master.
-5) Discussion of assignments from the user stories for other members.
+5) Discussion of assignments from the user stories for other members.   
 Neelu on userstory 1; Anita and Sirdath user story 2; Yang, Youngtang and Bochang user story 4, Dania user story 4.
 
 
@@ -87,9 +87,64 @@ Attendees: All members of group A except Anita.
 
 Items discussed:
 
-1) Discussion of sorting listing items in database with 3 categories. 
+1) Discussion of sorting listing items in database with 3 categories.  
 The requirement that items in the database must be able to be sorted based on the clicked category which are cascaded from broad to narrow.
 
-2) Discussion of generation of pages automatically for specific listings and user profiles.
+2) Discussion of generation of pages automatically for specific listings and user profiles.   
 The item listings and user profiles should be created automatically for each unique item and user right after they are created and entered into the database.
+
+
+## [SOEN 341 – Sprint 3, 4th Meeting] Meeting Minutes
+Location: 400-2 hall building   
+Date: 13/10/17   
+Time: 11:20 AM – 12:10 PM   
+Attendees: All members of group A.
+
+
+Items discussed:
+
+1) Unit testing for continuous integration.    
+We decided to change it from java to php because the java was made to support the back end however it never ended up being used.   
+
+2) Creating of priority labels.    
+The creation of priority labels allows for better detailing of what issues require immediate attention and which can be put aside at the moment.   
+ 
+3) Development of burndown chats for sprint 4 and the assignment of points.
+Burndown charts help illustrate the remaining story points for the sprint vs the ideal burndown time. These also give an idea of when the sprint is ahead/behind progress wise. Since we were just introduced to them we will be including them for sprint 3.   	   
+
+4) Breakdown of user stories into individual issues or tasks which can be assigned to individuals    and assign those priorities.      
+User stories should be broken into individual issues and tasks which have priority, ideal time and assigned to each person. This allows for better definition, assignment and tracking of the problem.   
+
+## [SOEN 341 – Sprint 3, 5th Meeting] Meeting Minutes
+Location: 8th floor hall building   
+Date: 16/10/17   
+Time: 1:35 PM – 1:50 PM   
+Attendees: All members of group A.
+
+
+Items discussed:
+
+1) Information on unit testing.     
+Unit testing is a vital part to continuous integration of the project. We have Travis setup for php and we require to create unit tests which will be able to test functionality prior to implementation.   
+
+2) Listings dynamic sorting discussion.      
+The sorting of items dynamically is complete and there are some features such as searching, cost filtering, and distance filtering which are proposed to be done also.   
+
+3) Discussion of picture upload and listings generation page.   
+The picture upload and generation of individual listings pages are going along well. We will be on schedule for its deliverables for this sprint.
+
+## [SOEN 341 – Sprint 3, 6th Meeting] Meeting Minutes
+Location: 8th floor hall building   
+Date: 18/10/17   
+Time: 11:45 AM – 12:00 PM   
+Attendees: All members of group A.
+
+
+Items discussed:
+
+1) Discussion of possible changes to listing and database storage of listing items.  
+There are concerns about possibly changing the way to list and store listings to better display them. These will be discussed and possibly implemented.
+
+2) Discussion of presentation for Friday class.
+The group has prepared and is getting ready to present a power point which will explain the project up to this point, its functionality, problems, technical background and problems.   
 
