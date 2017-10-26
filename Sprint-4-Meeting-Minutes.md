@@ -1,4 +1,4 @@
-# The contents of the fourth sprints meeting minutes.
+# The contents of the fourth sprint meeting minutes.
 ## [SOEN 341 – Sprint 4, 1st Meeting] Meeting Minutes
 Location: Room 400-2 hall building   
 Date: 20/10/17   
