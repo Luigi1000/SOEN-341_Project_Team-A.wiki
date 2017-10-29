@@ -1,5 +1,5 @@
-The contents of the first sprints meeting minutes.
-[SOEN 341 – Sprint 1, 1st Meeting] Meeting Minutes
+#The contents of the first sprints meeting minutes.
+##[SOEN 341 – Sprint 1, 1st Meeting] Meeting Minutes
 Location: 400-2
 Date: 15/9/17
 Time: 11:45 AM - 12:10 PM
