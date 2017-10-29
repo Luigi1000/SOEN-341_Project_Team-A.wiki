@@ -11,3 +11,4 @@ Back end:
 - MySQL for database management.
 
 The IDE's used by the members working on the project are Sublime for front end web development and MySQL's GUI web page and command line.
+[MEETINGS](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/MEETINGS)
