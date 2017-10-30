@@ -11,4 +11,15 @@ SPRINT 2
 * Setting Up Travis CI
 * Post few ads
 
+SPRINT 3
+* Creating User profile page
+* Generating listing pages for ads
+* Implementation of new features
+
+SPRINT 4
+* Unit test
+* Acceptance test
+* Burn down charts 
+
+
 
