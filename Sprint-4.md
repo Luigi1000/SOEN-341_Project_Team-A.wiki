@@ -34,17 +34,19 @@ Notes: Left over from sprint 3, complete the display and editing features of thi
 
 ***Assigned to***: **Alex, Dania**
 
-[Display city and province in each item listing](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/111)
+***Task***:
 
-[Create fields to edit city and province under user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/110)
+1.[Display city and province in each item listing](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/111)
 
-[Modify login so that logged out users only access the first two tabs ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/103)
+2.[Create fields to edit city and province under user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/110)
 
-[Display profile picture next to each seller's username](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/102)
+3.[Modify login so that logged out users only access the first two tabs ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/103)
 
-[Add profile picture to each user](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/101)
+4.[Display profile picture next to each seller's username](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/102)
 
-[Fix database warning when editing user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/100)
+5.[Add profile picture to each user](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/101)
+
+6.[Fix database warning when editing user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/100)
 
 [US #3  ""***Listing Page***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/104) 
 #### I want the system to be able to automatically generate a listing page for a specific item after the user has created a listing. This page will display the information entered about the item as well as the picture and the user who is selling the item along with who finally bought the item.
@@ -63,12 +65,14 @@ Notes: Fix issues caused by new “create a listing” page throwing php errors 
 ***Story points***: 10
 
 ***Assigned to***:** Dania, Neelu**
+ 
+***Task***:
 
-[Display user's profile picture in item.php](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/107)
+1.[Display user's profile picture in item.php](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/107)
 
-[Display user's name in item](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/106)
+2.[Display user's name in item](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/106)
 
-[Redirect to correct item page after submit](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/105)
+3.[Redirect to correct item page after submit](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/105)
 
 
 [US #4 ""***Implement searching bar function***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/95)
@@ -88,7 +92,13 @@ The ability to use the existing search bar at the top of the listings page to se
 
 ***Assigned to***: **Bochaun, Yang**
 
-[Search based on the keywords that user entered in search bar ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/108)
+***Task***:
+
+1.[Search base on province](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/112)
+
+2.[Search based on the keywords that user entered in search bar ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/108)
+
+3.[Search also based on the main category and cityName](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/109)
 
 
 User story 5:
