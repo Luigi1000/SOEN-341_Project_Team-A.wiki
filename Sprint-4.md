@@ -90,7 +90,7 @@ The ability to use the existing search bar at the top of the listings page to se
 
 ***Story points***: 16
 
-***Assigned to***: **Bochaun, Yang**
+***Assigned to***: **Bochuan, Yang**
 
 ***Task***:
 
