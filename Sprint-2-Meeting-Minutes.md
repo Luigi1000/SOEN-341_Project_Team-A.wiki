@@ -45,7 +45,7 @@ Register of users, logging in, session verification, and creation of testing lis
 The topics and the breakdown of how people will work on them are as follows for sprint 2:  
 
 Login: Yongtang  
-Register: Bochaun  
+Register: Bochuan  
 Listings: Yang An & Alex   
 Create a listing: Neelu  
 About/Contact pages: Dania  
