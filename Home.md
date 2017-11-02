@@ -23,4 +23,7 @@ The IDE's used by the members working on the project are Sublime for front end w
 
 * [ACCEPTANCE TEST](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/ACCEPTANCE-TEST)
 
+* [CLIENT SERVER ARCHITECTURE](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/CLIENT-SERVER-ARCHITECTURE)
+
+
 
