@@ -116,7 +116,7 @@ User story 5:
 
 ***Story points***: 12
 
-***Assigned to***:** Youngtaung**
+***Assigned to***:**Youngtaung**
 
 [US #6 ""***Cost based search***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/115)
 #### As a user the system should be able to filter items based on cost of a maximum budget.
