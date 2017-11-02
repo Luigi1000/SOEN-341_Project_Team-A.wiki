@@ -1,4 +1,4 @@
-User story 1: 
+[US #1""***Allow user to upload their image in profile ***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/87)
  #### I would like to allow users to be able to upload their own pictures for the listings and users pages and once uploaded the pictures should be stored on the server.
 ### Descrption : 
 The creation of a php script which can be used on both the specific item listing and user pages to select images, upload them to the server. These pictures MUST be able to be viewed on their respective pages. How the images are stored are up to you. There will be some links included here to get you started on this and I figure one person on their own can do this as we require more people on the other aspects.
@@ -15,6 +15,10 @@ Notes: The feature is mostly completed just requires some fine tuning to display
 ***Story points***: 8
 
 ***Assigned to***: **Neelu**
+
+***Task*** :
+
+1. [Support image upload functionality ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/88)
 
 [US #2  ""***User Profile***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/99)
 #### I want the system to be able to automatically generate the user’s profile after the user has been registered. These profiles can then be viewed by anyone and edited by the currently logged in user to include information about the user’s location, changing of their password, e-mail and profile picture.
@@ -36,17 +40,17 @@ Notes: Left over from sprint 3, complete the display and editing features of thi
 
 ***Task***:
 
-1.[Display city and province in each item listing](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/111)
+1. [Display city and province in each item listing](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/111)
 
-2.[Create fields to edit city and province under user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/110)
+2. [Create fields to edit city and province under user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/110)
 
-3.[Modify login so that logged out users only access the first two tabs ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/103)
+3. [Modify login so that logged out users only access the first two tabs ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/103)
 
-4.[Display profile picture next to each seller's username](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/102)
+4. [Display profile picture next to each seller's username](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/102)
 
-5.[Add profile picture to each user](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/101)
+5. [Add profile picture to each user](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/101)
 
-6.[Fix database warning when editing user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/100)
+6. [Fix database warning when editing user profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/100)
 
 [US #3  ""***Listing Page***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/104) 
 #### I want the system to be able to automatically generate a listing page for a specific item after the user has created a listing. This page will display the information entered about the item as well as the picture and the user who is selling the item along with who finally bought the item.
@@ -68,11 +72,11 @@ Notes: Fix issues caused by new “create a listing” page throwing php errors 
  
 ***Task***:
 
-1.[Display user's profile picture in item.php](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/107)
+1. [Display user's profile picture in item](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/107)
 
-2.[Display user's name in item](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/106)
+2. [Display user's name in item](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/106)
 
-3.[Redirect to correct item page after submit](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/105)
+3. [Redirect to correct item page after submit](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/105)
 
 
 [US #4 ""***Implement searching bar function***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/95)
@@ -94,11 +98,11 @@ The ability to use the existing search bar at the top of the listings page to se
 
 ***Task***:
 
-1.[Search base on province](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/112)
+1. [Search base on province](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/112)
 
-2.[Search based on the keywords that user entered in search bar ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/108)
+2. [Search based on the keywords that user entered in search bar ](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/108)
 
-3.[Search also based on the main category and cityName](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/109)
+3. [Search also based on the main category and cityName](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/109)
 
 
 User story 5:
@@ -116,7 +120,7 @@ User story 5:
 
 ***Story points***: 12
 
-***Assigned to***:**Youngtaung**
+***Assigned to***: **No one yet (May be delayed)**
 
 [US #6 ""***Cost based search***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/115)
 #### As a user the system should be able to filter items based on cost of a maximum budget.
@@ -134,4 +138,4 @@ User story 5:
 
 ***Story points***: 10
 
-***Assigned to***: **No one yet (May be delayed)**
+***Assigned to***: **Youngtaung**
