@@ -1,4 +1,4 @@
-[US #1""***Allow user to upload their image in profile ***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/87)
+[US #1 ""***Allow user to upload their image in profile***""](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/87)
  #### I would like to allow users to be able to upload their own pictures for the listings and users pages and once uploaded the pictures should be stored on the server.
 ### Descrption : 
 The creation of a php script which can be used on both the specific item listing and user pages to select images, upload them to the server. These pictures MUST be able to be viewed on their respective pages. How the images are stored are up to you. There will be some links included here to get you started on this and I figure one person on their own can do this as we require more people on the other aspects.
@@ -105,7 +105,7 @@ The ability to use the existing search bar at the top of the listings page to se
 3. [Search also based on the main category and cityName](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/109)
 
 
-User story 5:
+US #5 ""***Search by Province***""
 #### As a user the system should be able to filter items based on the distance away from the currently logged in user.
 ### Description:
  The ability to use the existing search bar at the top of the listings page to search for listing items based on keywords entered in both title and description of the item.
