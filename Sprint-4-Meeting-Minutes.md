@@ -48,6 +48,51 @@ The test unit for travis ci will be developed by all members so it is able to te
 3) Discussion of final report to be handed in at the end of project.    
 The final project report was brought to attention and a bit of discussion of what to do for it. Group decision is to take a look at the outline to have an idea for it in preparation but to start working on it when time is closer to the end and the teacher mentions it in class.
 
+## [SOEN 341 – Sprint 4, 4th Meeting] Meeting Minutes
+Location: Room 400-2 in hall building   
+Date: 27/10/17    
+Time: 11:30 AM – 12:05 PM     
+Attendees: All members of group A.   
+
+
+Items discussed:
+
+1) Discussion about the acceptance test to be performed for all new and prior features for the project.    
+All features will be subjected to acceptance tests to validate that they function as expected and produce the expected result after implementation. Both unit tests with travis ci and manual verification can be done to validate the functionality of the feature for the acceptance.
+
+2) Discussion about coding style and quality.    
+The code of the project should follow a set style which should be seen in the structure of the code. The quality of the code should also be kept clean with comments to allow for clear understanding of it from a brief pass over it. Refactoring older code to match these styles and including comments should be done to achieve this. 
+
+3) Discussion about the documentation of the project required for sprint 4 and things going forward.    
+The documentation required is the burndown chart to show the progress of features being developed over the span on the sprint, the system diagram to show the overall architecture of the system and the expansion of the wiki to include references to issues and other expansions of information for the system on the wiki. 
+
+## [SOEN 341 – Sprint 4, 5th Meeting] Meeting Minutes
+Location: 8th floor hall building   
+Date: 30/10/17    
+Time: 1:30 PM – 2:00 PM     
+Attendees: All members of group A.   
+
+
+Items discussed:
+
+1) Discussion about the completion of the search bar function.   
+Searches based on keywords, category and city entered by the user. City can be selected by the providence or specific city. Looks for searched keywords in both item name and description. 
+
+2) Discussion of coding style and quality of code.   
+The style for web and php code should follow the basic W3 and PHP conventions and documentation style for program code and quality. They will be looking into other styles to check the style of the code.
+
+3) Discussion of the acceptance tests to be done for current and previous sprints.    
+The acceptance tests for features for sprint 4 and going forward will be subjected to both unit testing as well as manual hand testing with documentation. Due to time and to validate the work pior to sprit 4 all previous features will be done by manual hand testing with documentation.
+
+4) Discussion about progression of burndown chart, system diagram and wiki documentation.    
+The progression of the burndown chart is going well with respect to the work performed on the sprint and it will be submitted near the end before the deliverable date to try to make it as accurate as possible. The system diagram is almost done and will be posted within a day or two once it is complete and received. Both these documents as well as other expansion of information will be available on the wiki to be able to better represent and define the work being done.  
+
+
+
+
+
+
+
 
 
 
