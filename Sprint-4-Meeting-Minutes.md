@@ -110,6 +110,9 @@ After being brainstormed and expanded upon for a while some of the following ide
 
 These will be expanded into full user stories and story point breakdowns after the next meeting and recorded to then be put on the wiki along with other features which will may be left over from sprint 4. A noticeable issue is the unit and acceptance testing and which while started has not fully been fully grasped or completed by other members of the team, because of this there will be a much greater focus on: actually going over these topics with them, making sure they are completed and implemented.
 
+3) Discussion about the quality of code and style which will be followed.    
+The style of code which will be followed is the PHP Standard Recommendation PSR-1 and part PSR-2 for php and the general convention of W3 for html. 
+
 
 
 
