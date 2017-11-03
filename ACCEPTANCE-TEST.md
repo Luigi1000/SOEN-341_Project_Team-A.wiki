@@ -18,3 +18,31 @@ unit test (SearchbarTest):
 -Actual output: All kinds of dogs that in Quebec province are listed on the listings.php page.
 Results: the unit test passed successfully on the local server; however, it can not pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
+
+Acceptance test for the User story 4 in sprint 3:
+
+Test description: the listed items are able to dynamically filter based on the category which was clicked by the user.
+In order to pass this acceptance test, 3 unit tests must be run first and pass successfully.
+1st unit test (categoryTest):
+-Test input: $category = ‘Pet’
+-Expected output: All the items in database which the data in ProductCategory1 column equals to ‘Pet’ will be displayed on the listings.php page. 
+-Actual output: All kinds of pets that under the Pet category are listed on the listings.php page.
+Second unit test (subcategoryTest):
+-Test input: $category = ‘Pet’, $subcategory = ‘Dog’
+-Expected output: All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ will be displayed on the listings.php page. 
+-Actual output: All kinds of dogs that under the Pet category are listed on the listings.php page.
+Third unit test (ssubcategoryTest):
+-Test input: $category = ‘Pet’, $subcategory = ‘Dog’, $ssubcategory = ‘pug’
+-Expected output: All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ and the data in  ProductCategory3 column equals to ‘pug’ will be displayed on the listings.php page. 
+-Actual output: All pug dogs that under the Pet category are listed on the listings.php page.
+Results: all 3 unit tests pass successfully on the local server; however, neither can pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
+
+
+Acceptance test for user login:   
+Test Description: To test if the login function correctly decides whether the input email address matches the input password and whether the input email address is already registered.
+Test input:	      $inputName = 'wilsonluyongtang@gmail.com'
+	                $inputPwd = 'Abc123456!'
+Expected output:	The function should return false since the input email address doesn’t exist in the database (i.e. the email address is not registered).
+Actual output:	  The function actually returned false which matches the expected output.
+Result:	          The login function passes the unit test.
+
