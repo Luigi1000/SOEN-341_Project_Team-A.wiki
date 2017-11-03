@@ -46,5 +46,14 @@ Test input:	      $inputName = 'wilsonluyongtang@gmail.com'
 	                $inputPwd = 'Abc123456!'
 Expected output:	The function should return false since the input email address doesn’t exist in the database (i.e. the email address is not registered).
 Actual output:	  The function actually returned false which matches the expected output.
-Result:	          The login function passes the unit test.
+Result:	          The login function passes the unit test.   
+ 
+Acceptance test to be able to edit user profile.
+Test Description: To test if the user is able to edit profile correctly. 
+Test input:	      $userName = 'neel' 
+                      $address = '123 St catherine' 
+                      $phoneNumber = '5146541232'
+Expected output:	The input value should match the value getting saved 
+Actual output:	  The function actually saves the input correctly into database which matches the expected output. 
+Result: The edit profile function passes the unit test. 
 
