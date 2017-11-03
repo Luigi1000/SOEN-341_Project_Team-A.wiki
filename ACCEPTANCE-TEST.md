@@ -19,6 +19,7 @@ unit test (SearchbarTest):
 Results: the unit test passed successfully on the local server; however, it can not pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
 
+
 Acceptance test for the User story 4 in sprint 3:
 
 Test description: the listed items are able to dynamically filter based on the category which was clicked by the user.
@@ -36,6 +37,7 @@ Third unit test (ssubcategoryTest):
 -Expected output: All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ and the data in  ProductCategory3 column equals to ‘pug’ will be displayed on the listings.php page. 
 -Actual output: All pug dogs that under the Pet category are listed on the listings.php page.
 Results: all 3 unit tests pass successfully on the local server; however, neither can pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
+
 
 
 Acceptance test for user login:   
