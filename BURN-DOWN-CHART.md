@@ -1,1 +1,3 @@
-[SPRINT4](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/132)
+//[SPRINT4](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/132)
+The burn down chart for sprint 4:   
+![](https://github.com/Luigi1000/SOEN-341_Project_Team-A/blob/master/burndown%20chart.png?raw=true)
