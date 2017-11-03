@@ -18,7 +18,7 @@ unit test (SearchbarTest):
 -Actual output: All kinds of dogs that in Quebec province are listed on the listings.php page.
 Results: the unit test passed successfully on the local server; however, it can not pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
-
+   
 
 Acceptance test for the User story 4 in sprint 3:
 
@@ -39,7 +39,7 @@ Third unit test (ssubcategoryTest):
 Results: all 3 unit tests pass successfully on the local server; however, neither can pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
 
-
+   
 Acceptance test for user login:   
 Test Description: To test if the login function correctly decides whether the input email address matches the input password and whether the input email address is already registered.
 Test input:	      $inputName = 'wilsonluyongtang@gmail.com'
