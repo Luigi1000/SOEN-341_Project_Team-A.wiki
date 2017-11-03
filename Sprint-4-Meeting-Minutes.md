@@ -87,8 +87,28 @@ The acceptance tests for features for sprint 4 and going forward will be subject
 4) Discussion about progression of burndown chart, system diagram and wiki documentation.    
 The progression of the burndown chart is going well with respect to the work performed on the sprint and it will be submitted near the end before the deliverable date to try to make it as accurate as possible. The system diagram is almost done and will be posted within a day or two once it is complete and received. Both these documents as well as other expansion of information will be available on the wiki to be able to better represent and define the work being done.  
 
+## [SOEN 341 – Sprint 4, 6th Meeting] Meeting Minutes
+Location: S2 floor of JMSB building   
+Date: 1/11/17    
+Time: 12:15 PM – 12: PM     
+Attendees: All members of group A.   
 
 
+Items discussed:
+
+1) Discussion about missing elements for deliverables. 
+Burn down chart, system architecture and coding styles are all being sent to be posted on to the wiki so they can be referenced.
+
+2) Discussion about planning for sprint 5 & 6.
+After being brainstormed and expanded upon for a while some of the following ideas are planned for next sprint:
+
+-	Sorting based on price based on price from highest-lowest and vice versa.
+-	Sorting based on price based publish date from highest-lowest and vice versa.
+-	User rating of users.
+-	Private Messages between user and seller.
+-	Improvement about security of SQL server.
+
+These will be expanded into full user stories and story point breakdowns after the next meeting and recorded to then be put on the wiki along with other features which will may be left over from sprint 4. A noticeable issue is the unit and acceptance testing and which while started has not fully been fully grasped or completed by other members of the team, because of this there will be a much greater focus on: actually going over these topics with them, making sure they are completed and implemented.
 
 
 
