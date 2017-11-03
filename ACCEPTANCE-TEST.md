@@ -2,6 +2,7 @@
 
 ### SPRINT 4
 
+
  US #4 [Searching of items based on the keywords](https://github.com/Luigi1000/SOEN-341_Project_Team-A/pull/126)
 
 
