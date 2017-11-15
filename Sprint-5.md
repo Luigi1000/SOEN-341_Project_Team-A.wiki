@@ -1,4 +1,4 @@
-User story 1: 
+##  **User story 1:** 
 #### I want the system to be able to automatically generate the user’s profile after the user has been registered. These profiles can then be viewed by anyone and edited by the currently logged in user to include information about the user’s location, changing of their password, e-mail and profile picture.
 
 ### Descrption :
@@ -13,12 +13,13 @@ Notes: Left over from sprint 4, complete the display and editing features of thi
 
 ***Required person***: 2
 
-***Assigned to***: **Alex
+***Assigned to***: _Alex_
 
 ***Story points***: 4
 
-User story 2: 
-
+## User story 2: 
+[Issue #134](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/134)
+[Issue #135](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/135)
 #### As a user I would like to be able to sort listings items from highest to lowest or lowest to highest by being able to sort items based on price using a dropdown list while on the listings page.
 
 ### Descrption : 
@@ -32,13 +33,14 @@ Have listings have the ability to be sorted by price in both ascending and desce
 
 ***Required person***: 2
 
-***Assigned to***: **Yang & Bochaun
+***Assigned to***: _Yang & Bochuan_
 
 ***Story points***: 8
 
 
-User story 3: 
-
+## User story 3: 
+[Issue #136](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/136)
+[Issue #137](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/137)
 #### As a user I would like to be able to sort listings items from highest to lowest or lowest to highest
 by being able to sort items based on publish date (date the listing was posted) using a dropdown list while on the listings page.
 
@@ -53,11 +55,11 @@ by being able to sort items based on publish date (date the listing was posted) 
 
 ***Required person***: 1
 
-***Assigned to***: **Youngtaung
+***Assigned to***: **Youngtang
 
 ***Story points***: 7
 
-User story 4:
+## User story 4:
 #### As a user I would like to be able to give a user rating which can be viewed by anyone. It must have a value between 1 to 5 and allow a comment with the rating.
 
 ### Descrption : 
@@ -76,7 +78,7 @@ Have an extension of the user profile which allows the ratings and comments to r
 ***Story points***: 6
 
 
-User story 5:
+## User story 5:
 #### As a user I would like to be able to have two way communication with a seller about a listing. It must be accessible from a new page for reading/writing new messages.
 
 ### Descrption : 
@@ -94,7 +96,7 @@ A new page which will act like an inbox and allow a user to click on messages re
 
 ***Story points***: 11
 
-User story 6:
+## User story 6:
 #### The system must be secure so that the root access to the MySQL server has a password on it while still functional.
 
 ### Descrption : 
