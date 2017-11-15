@@ -31,7 +31,7 @@ In order to pass this acceptance test, 3 unit tests must be run first and pass s
 
 1st unit test (categoryTest):
 
-**-Test input: **$category = ‘Pet’
+**-Test input:**$category = ‘Pet’
 
 **-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ will be displayed on the listings.php page. 
 
