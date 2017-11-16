@@ -1,5 +1,39 @@
  ## ACCEPTANCE TEST FOR USER STORIES 
 
+### SPRINT 3
+**_Acceptance test for the US #4_**
+[US Description](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/Sprint-3-Meeting-Minutes)
+
+**Test description:** the listed items are able to dynamically filter based on the category which was clicked by the user.
+In order to pass this acceptance test, 3 unit tests must be run first and pass successfully.
+
+1st unit test (categoryTest):
+
+**-Test input:**$category = ‘Pet’
+
+**-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ will be displayed on the listings.php page. 
+
+**-Actual output:** All kinds of pets that under the Pet category are listed on the listings.php page.
+
+Second unit test (subcategoryTest):
+
+**-Test input**: $category = ‘Pet’, $subcategory = ‘Dog’
+
+**-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ will be displayed on the listings.php page. 
+
+**-Actual output:** All kinds of dogs that under the Pet category are listed on the listings.php page.
+
+Third unit test (ssubcategoryTest):
+
+**-Test input:** $category = ‘Pet’, $subcategory = ‘Dog’, $ssubcategory = ‘pug’
+
+**-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ and the data in  ProductCategory3 column equals to ‘pug’ will be displayed on the listings.php page. 
+
+**-Actual output:** All pug dogs that under the Pet category are listed on the listings.php page.
+
+**Results:** all 3 unit tests pass successfully on the local server; however, neither can pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
+
+
 ### SPRINT 4
 
 **_Acceptance test to be able to edit user profile US #1:_**
@@ -61,38 +95,4 @@ unit test (SearchbarTest):
 **-Results:** the unit test passed successfully on the local server; however, it can not pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
    
-### SPRINT 3
-**_Acceptance test for the US #4_**
-[US Description](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/Sprint-3-Meeting-Minutes)
-
-**Test description:** the listed items are able to dynamically filter based on the category which was clicked by the user.
-In order to pass this acceptance test, 3 unit tests must be run first and pass successfully.
-
-1st unit test (categoryTest):
-
-**-Test input:**$category = ‘Pet’
-
-**-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ will be displayed on the listings.php page. 
-
-**-Actual output:** All kinds of pets that under the Pet category are listed on the listings.php page.
-
-Second unit test (subcategoryTest):
-
-**-Test input**: $category = ‘Pet’, $subcategory = ‘Dog’
-
-**-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ will be displayed on the listings.php page. 
-
-**-Actual output:** All kinds of dogs that under the Pet category are listed on the listings.php page.
-
-Third unit test (ssubcategoryTest):
-
-**-Test input:** $category = ‘Pet’, $subcategory = ‘Dog’, $ssubcategory = ‘pug’
-
-**-Expected output:** All the items in database which the data in ProductCategory1 column equals to ‘Pet’ and the data in  ProductCategory2 column equals to ‘Dog’ and the data in  ProductCategory3 column equals to ‘pug’ will be displayed on the listings.php page. 
-
-**-Actual output:** All pug dogs that under the Pet category are listed on the listings.php page.
-
-**Results:** all 3 unit tests pass successfully on the local server; however, neither can pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
-
-
 
