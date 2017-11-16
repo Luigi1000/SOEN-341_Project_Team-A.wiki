@@ -109,6 +109,7 @@ unit test (SortByTest):
 -Expected output: All the items output by the method should be displayed in descending order in terms of price (i.e. the price of the following item should be not higher than that of the preceding item).
 
 -Actual output: The price of the first item was not lower than that of the second item, which matched the expected output.
+
 Results: The actual output matched the expected output which means the unit test was passed on the Travis UI. The user should accept this feature (issue #134).
 
 **_Acceptance test for Sorting lowest to higesht US#2_**
@@ -117,9 +118,13 @@ Test description:
 To test whether a user is allowed to sort the listings items in ascending order in terms of price (from lowest to highest price) on the listings.php page.
 In order to pass the acceptance test of this user story, one unit test must be run first and pass successfully.
 unit test (SortByTest):
+
 -Test input: $input = ‘priceAsc’ (to call the appropriate method)
+
 -Expected output: All the items output by the method should be displayed in ascending order in terms of price (i.e. the price of the following item should be not lower than that of the preceding item). 
+
 -Actual output: The price of the first item was not higher than that of the second item, which matched the expected output.
+
 Results: The actual output matched the expected output which means the unit test was passed on the Travis UI. The user should accept this feature (issue #135)
 
 
