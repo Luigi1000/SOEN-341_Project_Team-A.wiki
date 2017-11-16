@@ -43,7 +43,7 @@ Have listings have the ability to be sorted by price in both ascending and desce
 
 ## [US#3 User can sort all the items that are displayed on the listings page based on the publish date from newest to oldest](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/136)
 
-#### As a user I would like to be able to sort listings items from highest to lowest or lowest to highest
+#### As a user I would like to be able to sort listings items from newest to oldest or oldest to newest 
 by being able to sort items based on publish date (date the listing was posted) using a dropdown list while on the listings page.
 
 ### Descrption :
