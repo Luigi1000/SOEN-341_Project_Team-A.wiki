@@ -2,8 +2,47 @@
 
 ### SPRINT 4
 
+**_Acceptance test to be able to edit user profile US #1:_**
 
-**_Acceptance test for the User story 4_**
+**Test Description:** To test if the user is able to edit profile correctly. 
+
+**Test input:**	      $userName = 'neel' 
+                      $address = '123 St catherine' 
+                      $phoneNumber = '5146541232'
+
+**Expected output:**	The input value should match the value getting saved 
+
+**Actual output:**	  The function actually saves the input correctly into database which matches the expected output. 
+
+**Result:** The edit profile function passes the unit test. 
+
+**_Acceptance test for single item page US #3:_**
+
+**Test Description:** To test if the item’s name, description, price, seller, location and picture is displayed along with the seller’s user name and profile picture.
+
+**Test input:** The user first click on the Listings tab from the Home page. Then, the user clicks on an item displayed on that page.
+
+**Expected output:** By clicking on an item form the listings page, the user should be directed to a new page that displays the item’s name, price, seller’s name, seller’s profile picture and location.
+
+**Actual output:** When clicking on a item, the user is directed to a new page that displays the item’s name, price, picture, seller’s name, seller’s profile picture picture and location. 
+
+**Results:** This test passes since the expected output matches the actual output. 
+
+
+**_Acceptance test for user login:_**  
+ 
+**Test Description:** To test if the login function correctly decides whether the input email address matches the input password and whether the input email address is already registered.
+
+**Test input:**	      $inputName = 'wilsonluyongtang@gmail.com; $inputPwd = 'Abc123456!'
+
+**Expected output:**	The function should return false since the input email address doesn’t exist in the database (i.e. the email address is not registered).
+
+**Actual output:**	  The function actually returned false which matches the expected output.
+
+**Result:**          The login function passes the unit test.   
+ 
+
+**_Acceptance test for the Search bar US #4_**
 [US Description](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/Sprint-4)
 
 
@@ -23,7 +62,7 @@ unit test (SearchbarTest):
 
    
 ### SPRINT 3
-**_Acceptance test for the User story 4_**
+**_Acceptance test for the US #4_**
 [US Description](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/Sprint-3-Meeting-Minutes)
 
 **Test description:** the listed items are able to dynamically filter based on the category which was clicked by the user.
@@ -56,43 +95,4 @@ Third unit test (ssubcategoryTest):
 **Results:** all 3 unit tests pass successfully on the local server; however, neither can pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
 
- ### OTHER 
-**_Acceptance test for user login:_**  
- 
-**Test Description:** To test if the login function correctly decides whether the input email address matches the input password and whether the input email address is already registered.
 
-**Test input:**	      $inputName = 'wilsonluyongtang@gmail.com; $inputPwd = 'Abc123456!'
-
-**Expected output:**	The function should return false since the input email address doesn’t exist in the database (i.e. the email address is not registered).
-
-**Actual output:**	  The function actually returned false which matches the expected output.
-
-**Result:**          The login function passes the unit test.   
- 
-
-**_Acceptance test to be able to edit user profile:_**
-
-**Test Description:** To test if the user is able to edit profile correctly. 
-
-**Test input:**	      $userName = 'neel' 
-                      $address = '123 St catherine' 
-                      $phoneNumber = '5146541232'
-
-**Expected output:**	The input value should match the value getting saved 
-
-**Actual output:**	  The function actually saves the input correctly into database which matches the expected output. 
-
-**Result:** The edit profile function passes the unit test. 
-
-
-**_Acceptance test for single item page:_**
-
-**Test Description:** To test if the item’s name, description, price, seller, location and picture is displayed along with the seller’s user name and profile picture.
-
-**Test input:** The user first click on the Listings tab from the Home page. Then, the user clicks on an item displayed on that page.
-
-**Expected output:** By clicking on an item form the listings page, the user should be directed to a new page that displays the item’s name, price, seller’s name, seller’s profile picture and location.
-
-**Actual output:** When clicking on a item, the user is directed to a new page that displays the item’s name, price, picture, seller’s name, seller’s profile picture picture and location. 
-
-**Results:** This test passes since the expected output matches the actual output. 
