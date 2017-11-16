@@ -78,7 +78,7 @@ Have an extension of the user profile which allows the ratings and comments to r
 ***Story points***: 6
 
 
-## User story 5:
+## [US#5 Messaging between Users](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/145)
 #### As a user I would like to be able to have two way communication with a seller about a listing. It must be accessible from a new page for reading/writing new messages.
 
 ### Descrption : 
@@ -95,6 +95,16 @@ A new page which will act like an inbox and allow a user to click on messages re
 ***Assigned to***: **Anita
 
 ***Story points***: 11
+***TASK***:
+[Create table in database message information](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/146)
+
+[Create an inbox page](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/147)
+
+[Display messages with chosen user](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/148)
+
+[Add ability to send message on inbox page](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/149)
+
+[Link contact button on item listing to inbox](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/150)
 
 ## User story 6:
 #### The system must be secure so that the root access to the MySQL server has a password on it while still functional.
