@@ -24,6 +24,8 @@ IP Address of Live server: 173.206.18.58:8080
 
 * [BURN DOWN CHART](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/BURN-DOWN-CHART)
 
+* [UNIT TEST](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/UNIT-TEST)
+
 * [ACCEPTANCE TEST](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/ACCEPTANCE-TEST)
 
 * [CLIENT SERVER ARCHITECTURE](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/CLIENT-SERVER-ARCHITECTURE)
