@@ -2,7 +2,7 @@
 
 [UNIT TEST FOR US#4](https://github.com/Luigi1000/SOEN-341_Project_Team-A/pull/117)
 
-[UNIT TEST FOR Edite Profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/tree/master/unittests)
+[UNIT TEST FOR Edit Profile](https://github.com/Luigi1000/SOEN-341_Project_Team-A/tree/master/unittests)
 
 [UNIT TEST FOR Item page](https://github.com/Luigi1000/SOEN-341_Project_Team-A/tree/master/unittests)
 
