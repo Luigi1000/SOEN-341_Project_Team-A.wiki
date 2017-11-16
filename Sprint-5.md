@@ -17,9 +17,8 @@ Notes: Left over from sprint 4, complete the display and editing features of thi
 
 ***Story points***: 4
 
-## User story 2: 
-[Issue #134](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/134)
-[Issue #135](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/135)
+## [US#2 User can sort all the items that are displayed on the listings](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/134)
+
 #### As a user I would like to be able to sort listings items from highest to lowest or lowest to highest by being able to sort items based on price using a dropdown list while on the listings page.
 
 ### Descrption : 
@@ -37,10 +36,12 @@ Have listings have the ability to be sorted by price in both ascending and desce
 
 ***Story points***: 8
 
+***TASK***:
+[user can sort all the items that are displayed on the listings page based on the items' price from lowest to highest](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/135)
 
-## User story 3: 
-[Issue #136](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/136)
-[Issue #137](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/137)
+
+## [US#3 User can sort all the items that are displayed on the listings page based on the publish date from newest to oldest](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/136)
+
 #### As a user I would like to be able to sort listings items from highest to lowest or lowest to highest
 by being able to sort items based on publish date (date the listing was posted) using a dropdown list while on the listings page.
 
@@ -58,7 +59,9 @@ by being able to sort items based on publish date (date the listing was posted) 
 ***Assigned to***: **Youngtang
 
 ***Story points***: 7
+***TASK***: 
 
+[user can sort all the items that are displayed on the listings page based on the publish date from oldest to newest](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/137)
 ## User story 4:
 #### As a user I would like to be able to give a user rating which can be viewed by anyone. It must have a value between 1 to 5 and allow a comment with the rating.
 
