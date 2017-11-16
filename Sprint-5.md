@@ -37,6 +37,7 @@ Have listings have the ability to be sorted by price in both ascending and desce
 ***Story points***: 8
 
 ***TASK***:
+
 [user can sort all the items that are displayed on the listings page based on the items' price from lowest to highest](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/135)
 
 
@@ -59,6 +60,7 @@ by being able to sort items based on publish date (date the listing was posted) 
 ***Assigned to***: **Youngtang
 
 ***Story points***: 7
+
 ***TASK***: 
 
 [user can sort all the items that are displayed on the listings page based on the publish date from oldest to newest](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/137)
