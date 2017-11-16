@@ -94,5 +94,20 @@ unit test (SearchbarTest):
 
 **-Results:** the unit test passed successfully on the local server; however, it can not pass the travis. The reason is that there are some tiny issues on the travis configuration at this point.
 
+### SPRINT 5
+
+**_Acceptance test for Sorting highest to lowest US#2_**
+
+Test description: 
+To test whether a user is able to sort the listings items in descending order in terms of price (from highest to lowest price) on the listings.php page.
+In order to pass the acceptance test of this user story, one unit test must be run first and pass successfully.
+unit test (SortByTest):
+-Test input: $input = ‘priceDesc’ (to call the appropriate method)
+-Expected output: All the items output by the method should be displayed in descending order in terms of price (i.e. the price of the following item should be not higher than that of the preceding item).
+-Actual output: The price of the first item was not lower than that of the second item, which matched the expected output.
+Results: The actual output matched the expected output which means the unit test was passed on the Travis UI. The user should accept this feature (issue #134).
+
+
+
    
 
