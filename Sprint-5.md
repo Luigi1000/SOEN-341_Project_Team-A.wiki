@@ -111,6 +111,7 @@ A new page which will act like an inbox and allow a user to click on messages re
 
 [Link contact button on item listing to inbox](https://github.com/Luigi1000/SOEN-341_Project_Team-A/issues/150)
 
+
 ## User story 6:
 #### The system must be secure so that the root access to the MySQL server has a password on it while still functional.
 
