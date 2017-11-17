@@ -73,7 +73,7 @@ Travis was discussed about how to resolve the issues with the database errors an
 ## [SOEN 341 – Sprint 5, 4th Meeting] Meeting Minutes
 Location: Room 400-2 hall building   
 Date: 10/11/17    
-Time: 11:30 AM - 12:10 PM     
+Time: 1:30 PM - 2:10 PM     
 Attendees: All members of group A.   
 
 
