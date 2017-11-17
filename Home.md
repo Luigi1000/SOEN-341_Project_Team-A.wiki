@@ -30,5 +30,8 @@ IP Address of Live server: 173.206.18.58:8080
 
 * [CLIENT SERVER ARCHITECTURE](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/CLIENT-SERVER-ARCHITECTURE)
 
+* [CODING STYLE](https://github.com/Luigi1000/SOEN-341_Project_Team-A/wiki/Coding-style/_edit)
+
+
 
 
