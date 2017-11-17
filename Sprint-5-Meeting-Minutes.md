@@ -38,7 +38,7 @@ There are 5 main features which have user stories which will be worked on for sp
 
 These features will be expanded in detail and explain who is working on what and posted on the wiki.
 
-2) Discussion about unit and acceptance tests which need to be completed.
+2) Discussion about unit and acceptance tests which need to be completed.   
 Everyone will be completing unit and acceptance tests for the aspects they are working on, everyone will be working towards preforming the acceptance tests for the older features.
 
 
