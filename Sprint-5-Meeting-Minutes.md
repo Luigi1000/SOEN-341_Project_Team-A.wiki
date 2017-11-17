@@ -55,4 +55,46 @@ Items discussed:
 1) Discussion of the breakdown for user stories for sprint 5.
 The user stories and their break downed detail has already been sent out to everyone and is going to be put on the wiki soon.
 
- 
+## [SOEN 341 – Sprint 5, 4th Meeting] Meeting Minutes
+Location: Room 400-2 hall building   
+Date: 10/11/17    
+Time: 11:30 AM - 12:10 PM     
+Attendees: All members of group A.   
+
+
+Items discussed:
+
+1) Discussion about thing for sprint 6.
+With the end of sprint 5 being the last sprint to include new features it will wrap up all new development of the project. Sprint 6 will be about refining and cleanup of the project overall to ensure that it is the best it can be.
+
+ 2) Discussion about Travis.
+Travis was discussed about how to resolve the issues with the database errors and it will be solved prior to the next meeting and shown.
+
+## [SOEN 341 – Sprint 5, 4th Meeting] Meeting Minutes
+Location: Room 400-2 hall building   
+Date: 10/11/17    
+Time: 11:30 AM - 12:10 PM     
+Attendees: All members of group A.   
+
+
+Items discussed:
+
+1) Discussion about thing for sprint 6.
+With the end of sprint 5 being the last sprint to include new features it will wrap up all new development of the project. Sprint 6 will be about refining and cleanup of the project overall to ensure that it is the best it can be.
+
+ 2) Discussion about Travis.
+Travis was discussed about how to resolve the issues with the database errors and it will be solved prior to the next meeting and shown.
+
+## [SOEN 341 – Sprint 5, 6th Meeting] Meeting Minutes
+Location: 8th floor hall building   
+Date: 15/11/17    
+Time: 11:30 AM - 12:00 PM     
+Attendees: All members of group A.   
+
+
+Items discussed:
+
+1) Discussion of the plans for sprint 6.
+Sprint 6 will focus on the cleaning up and completion of the product and as such shall contain new features. It will however ensure functionality of the project and any changes needed to improve issues with existing features.  
+
+
