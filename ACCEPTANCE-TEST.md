@@ -127,6 +127,30 @@ unit test (SortByTest):
 
 Results: The actual output matched the expected output which means the unit test was passed on the Travis UI. The user should accept this feature (issue #135)
 
+**_Acceptance test for Sorting new to old US#3_**
+
+Test description: 
+To test whether a user is able to sort the listings items based on the publish date (the item published latest is displayed first) on the listings.php page.
+In order to pass the acceptance test of this user story, one unit test must be run first and pass successfully.
+unit test (SortByTest):
+-Test input: $input = ‘dateDesc’ (to call the appropriate method)
+-Expected output: All the items output by the method should be displayed following the order such that the item published latest is displayed first. 
+-Actual output: The publish date of the first item was not earlier than that of the second item, which matched the expected output.
+Results: The actual output matched the expected output which means the unit test was passed on the Travis UI. The user should accept this feature (issue #136).
+
+**_Acceptance test for Sorting old to new US#3_**
+
+Test description: 
+To test whether a user is able to sort the listings items based on the publish date (the item published earliest is displayed first) on the listings.php page.
+In order to pass the acceptance test of this user story, one unit test must be run first and pass successfully.
+unit test (SortByTest):
+-Test input: $input = ‘dateAsc’ (to call the appropriate method)
+-Expected output: All the items output by the method should be displayed following the order such that the item published earliest is displayed first. 
+-Actual output: The publish date of the first item was not later than that of the second item, which matched the expected output.
+Results: The actual output matched the expected output which means the unit test was passed on the Travis UI. The user should accept this feature (issue #137).
+
+
+
 
 
 
