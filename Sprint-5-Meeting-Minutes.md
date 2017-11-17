@@ -8,10 +8,10 @@ Attendees: All members of group A. - Diana
 
 Items discussed:
 
-1) Discussion about being more focused on unit and acceptance testing.
+1) Discussion about being more focused on unit and acceptance testing.   
 Unit tests must be done for all new items before implementation and acceptance tests must be performed for all features since the start of the project.
 
-2) Discussion about system architecture.
+2) Discussion about system architecture.    
 The system architecture must be included for sprint 5. Ours is fine however we do not need to have so many clients on our diagram and it will be edited to only show 1.
 
 
@@ -24,7 +24,7 @@ Attendees: All members of group A.
 
 Items discussed:
 
-1) Discussion of features implemented in sprint 5.
+1) Discussion of features implemented in sprint 5.   
 There are 5 main features which have user stories which will be worked on for sprint 5 are:
 -	As a user I would like to be able to sort listings items from highest to lowest or lowest to highest by being able to sort items based on price using a dropdown list while on the listings page.
 
@@ -52,7 +52,7 @@ Attendees: All members of group A.
 
 Items discussed:
 
-1) Discussion of the breakdown for user stories for sprint 5.
+1) Discussion of the breakdown for user stories for sprint 5.   
 The user stories and their break downed detail has already been sent out to everyone and is going to be put on the wiki soon.
 
 ## [SOEN 341 – Sprint 5, 4th Meeting] Meeting Minutes
@@ -64,10 +64,10 @@ Attendees: All members of group A.
 
 Items discussed:
 
-1) Discussion about thing for sprint 6.
+1) Discussion about thing for sprint 6.   
 With the end of sprint 5 being the last sprint to include new features it will wrap up all new development of the project. Sprint 6 will be about refining and cleanup of the project overall to ensure that it is the best it can be.
 
- 2) Discussion about Travis.
+ 2) Discussion about Travis.   
 Travis was discussed about how to resolve the issues with the database errors and it will be solved prior to the next meeting and shown.
 
 ## [SOEN 341 – Sprint 5, 4th Meeting] Meeting Minutes
@@ -79,10 +79,10 @@ Attendees: All members of group A.
 
 Items discussed:
 
-1) Discussion about thing for sprint 6.
+1) Discussion about thing for sprint 6.   
 With the end of sprint 5 being the last sprint to include new features it will wrap up all new development of the project. Sprint 6 will be about refining and cleanup of the project overall to ensure that it is the best it can be.
 
- 2) Discussion about Travis.
+ 2) Discussion about Travis.   
 Travis was discussed about how to resolve the issues with the database errors and it will be solved prior to the next meeting and shown.
 
 ## [SOEN 341 – Sprint 5, 6th Meeting] Meeting Minutes
@@ -94,7 +94,7 @@ Attendees: All members of group A.
 
 Items discussed:
 
-1) Discussion of the plans for sprint 6.
+1) Discussion of the plans for sprint 6.   
 Sprint 6 will focus on the cleaning up and completion of the product and as such shall contain new features. It will however ensure functionality of the project and any changes needed to improve issues with existing features.  
 
 
