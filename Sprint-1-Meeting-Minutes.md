@@ -15,7 +15,7 @@ Unanimous agreement to use java as a supporting system for the project as everyo
 3.	Discussion and selection of who will be the team manager for the project.   
 Alex Jarowyj has volunteered to take up this task and manage the group.
 
-##[SOEN 341 – Sprint 1, 2nd Meeting] Meeting Minutes
+## [SOEN 341 – Sprint 1, 2nd Meeting] Meeting Minutes
 Location: 8th floor hall building  
 Date: 20/9/17   
 Time: 11:45 AM - 12:00 PM   
